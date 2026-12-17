@@ -94,7 +94,7 @@ und ausgewählte Publikationen enthält.
 ### Konfiguration
 
 1. Fügen Sie das Content-Element `Ausgewählte Projekte` ein.
-2. Öffnen Sie den Container im Page-Modul.
+2. Öffnen Sie den Container im Modul `Page` (TYPO3 v12 und v13) oder `Layout` (TYPO3 v14).
 3. Fügen Sie als Kindelement `Ausgewähltes Projekt` hinzu.
 4. Wählen Sie ein Bild aus.
 5. Wählen Sie im Feld `Ausgewähltes Projekt` genau ein importiertes Projekt aus.
@@ -115,7 +115,7 @@ werden.
 ### Konfiguration
 
 1. Fügen Sie das Content-Element `Ausgewählte Publikationen` ein.
-2. Öffnen Sie den Container im Page-Modul.
+2. Öffnen Sie den Container im Modul `Page` (TYPO3 v12 und v13) oder `Layout` (TYPO3 v14).
 3. Fügen Sie als Kindelement `Ausgewählte Publikation` hinzu.
 4. Wählen Sie ein Bild aus.
 5. Wählen Sie im Feld `Ausgewählte Publikation` genau eine importierte Publikation aus.
