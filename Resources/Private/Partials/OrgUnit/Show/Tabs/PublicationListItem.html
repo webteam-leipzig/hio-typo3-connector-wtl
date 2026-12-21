@@ -32,23 +32,7 @@
                     </f:else>
                 </f:if>
             </p>
-            <f:if condition="{publication.persons}">
-                <p class="py-0 mt-1">
-                    <f:for each="{publication.details.persons}" as="person" key="personIndex">
-                        <f:variable name="basePerson" value="{hio:findByProperty(haystack: publication.persons, property: 'objectId', value: person.id)}"/>
-                        <f:if condition="{personIndex} > 0">
-                            <f:then>
-                                <span class="p-0">,&nbsp;<f:render partial="Publication/List/Person" arguments="{person: person, uid: basePerson.uid}" /></span>
-                            </f:then>
-                            <f:else>
-                                <span class="p-0">
-                                    <f:render partial="Publication/List/Person" arguments="{person: person, uid: basePerson.uid}" />
-                                </span>
-                            </f:else>
-                        </f:if>
-                    </f:for>
-                </p>
-            </f:if>
+            <f:render partial="Publication/List/Authors" arguments="{publication: publication, settings: settings}" />
         </div>
     </li>
 </f:if>
