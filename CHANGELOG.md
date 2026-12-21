@@ -10,6 +10,13 @@ Es stellt Fluid-Templates, Data Processors und Backend-Vorschau-Renderer bereit.
 
 ---
 
+## [Latest]
+
+### Behoben – Publikationsautor:innen und Leerhinweis für Forschungsinfrastrukturen
+
+- Die Publikationsliste und der Publikations-Tab von Organisationseinheiten verwenden dieselbe Autorenausgabe. Sie setzt Kommas zwischen die Namen und berücksichtigt die konfigurierte Zielseite für Personenlinks.
+- Eine leere Liste von Forschungsinfrastrukturen zeigt den dazugehörigen Hinweis. Zuvor erschien dort der Hinweis für Ausgründungen.
+
 ## [1.6.0]
 
 ### Behoben – Publikationstitel in Listen und Detailansichten
