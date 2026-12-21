@@ -1,0 +1,22 @@
+<html
+        xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+        xmlns:hio="http://typo3.org/ns/Wtl/HioTypo3ConnectorWtl/ViewHelpers"
+        data-namespace-typo3-fluid="true" lang="en">
+
+<f:if condition="{publication.persons}">
+    <p class="py-0 mt-1">
+        <f:spaceless>
+            <f:for each="{publication.details.persons}" as="author" iteration="authorIterator">
+                <f:variable name="basePerson" value="{hio:findByProperty(haystack: publication.persons, property: 'objectId', value: author.id)}" />
+                <f:if condition="{authorIterator.index} > 0">
+                    <span>,&nbsp;</span>
+                </f:if>
+                <span><f:spaceless>
+                    <f:render partial="Publication/List/Person" arguments="{person: author, uid: basePerson.uid, settings: settings}" />
+                </f:spaceless></span>
+            </f:for>
+        </f:spaceless>
+    </p>
+</f:if>
+
+</html>
